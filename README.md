@@ -72,6 +72,11 @@ No internet? No problem.
 
 ---
 
+## To install this app below is the command
+Right-click → Open → "Open Anyway"
+# or via Terminal:
+xattr -cr /Applications/slackwatch.app
+
 ## 📝 Note on Development
 Since this is a menu-bar app (`LSUIElement: true`), you might see a "Failed to foreground app" message when running via terminal. This is normal behavior for background-only apps on macOS and can be safely ignored.
 

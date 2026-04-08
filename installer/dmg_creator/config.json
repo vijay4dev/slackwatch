@@ -1,0 +1,12 @@
+{
+  "title": "SlackWatch",
+  "icon-size": 80,
+  "window": {
+    "size": { "width": 540, "height": 380 }
+  },
+  "contents": [
+    { "x": 140, "y": 210, "type": "file",
+      "path": "../../build/macos/Build/Products/Release/slackwatch.app" },
+    { "x": 400, "y": 210, "type": "link", "path": "/Applications" }
+  ]
+}
